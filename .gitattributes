@@ -1,0 +1,1 @@
+Datos/Tabulado_*.csv filter=lfs diff=lfs merge=lfs -text
